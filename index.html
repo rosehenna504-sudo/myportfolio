@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Martin Luther King | Portfolio</title>
+  <style>
+    :root {
+      --navy: #1B2B4B;
+      --navy-dark: #111C33;
+      --crimson: #B22234;
+      --crimson-soft: #F9EBED;
+      --paper: #FAF9F6;
+      --white: #FFFFFF;
+      --ink: #1E242B;
+      --muted: #525B66;
+      --border: #DCE1E8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    /* Top stripe inspired by the American flag */
+    .flag-bar {
+      height: 8px;
+      background: linear-gradient(
+        to right,
+        var(--navy) 0%,
+        var(--navy) 35%,
+        var(--crimson) 35%,
+        var(--crimson) 100%
+      );
+    }
+
+    header {
+      background-color: var(--navy);
+      color: var(--white);
+      padding: 3.5rem 1.5rem;
+      border-bottom: 5px solid var(--crimson);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .profile-photo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--white);
+      background-color: var(--navy-dark);
+      flex-shrink: 0;
+    }
+
+    .hero-text h1 {
+      font-size: 2.25rem;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.4rem;
+    }
+
+    .tagline {
+      display: inline-block;
+      background-color: var(--crimson);
+      color: var(--white);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 3px;
+      margin-bottom: 0.85rem;
+    }
+
+    .hero-meta {
+      font-size: 0.95rem;
+      color: #E3E8F0;
+    }
+
+    .hero-meta a {
+      color: var(--white);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    main {
+      padding: 2.5rem 1.5rem 3.5rem;
+    }
+
+    section {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--navy);
+      border-radius: 6px;
+      padding: 1.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    section.highlight {
+      border-left-color: var(--crimson);
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 1.35rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .about-text {
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .detail-card {
+      background-color: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1rem;
+    }
+
+    .detail-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--crimson);
+      margin-bottom: 0.25rem;
+    }
+
+    .detail-value {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+      word-break: break-word;
+    }
+
+    .detail-value a {
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    .detail-value a:hover {
+      color: var(--crimson);
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: var(--navy-dark);
+      color: #CBD5E1;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      border-top: 4px solid var(--crimson);
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text h1 {
+        font-size: 1.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="flag-bar" aria-hidden="true"></div>
+
+  <header>
+    <div class="container hero">
+      <!-- Replace "profile.jpg" with your photo filename in the GitHub repo -->
+      <img
+        src="profile.jpg"
+        alt="Portrait of Martin Luther King"
+        class="profile-photo"
+      />
+      <div class="hero-text">
+        <span class="tagline">Justice &amp; Civil Rights</span>
+        <h1>Martin Luther King</h1>
+        <p class="hero-meta">
+          MPhil &bull; Atlanta &bull;
+          <a href="mailto:martinlutherkingjr@gmail.com">martinlutherkingjr@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="highlight" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+        <p class="about-text">
+          I am a Baptist minister, social activist, and civil rights leader dedicated to achieving
+          racial equality, economic justice, and human dignity through nonviolent resistance. Grounded
+          in my Christian faith and inspired by the teachings of Mahatma Gandhi, I believe that
+          peaceful protest and moral courage can dismantle systemic injustice and build a
+          &ldquo;Beloved Community&rdquo;.
+        </p>
+      </section>
+
+      <section aria-labelledby="overview-heading">
+        <h2 id="overview-heading">Profile Overview</h2>
+        <div class="details-grid">
+          <div class="detail-card">
+            <span class="detail-label">Name</span>
+            <span class="detail-value">Martin Luther King</span>
+          </div>
+          <div class="detail-card">
+            <span class="detail-label">Education</span>
+            <span class="detail-value">MPhil</span>
+          </div>
+          <div class="detail-card">
+            <span class="detail-label">City</span>
+            <span class="detail-value">Atlanta</span>
+          </div>
+          <div class="detail-card">
+            <span class="detail-label">Passion</span>
+            <span class="detail-value">Justice and Civil Rights</span>
+          </div>
+          <div class="detail-card">
+            <span class="detail-label">Email</span>
+            <span class="detail-value">
+              <a href="mailto:martinlutherkingjr@gmail.com">martinlutherkingjr@gmail.com</a>
+            </span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Martin Luther King &bull; Atlanta
+    </div>
+  </footer>
+</body>
+</html>
